@@ -8,6 +8,8 @@
 |---|---|
 | 报告人 | tyldx (tyldx@proton.me) |
 | 报告日期 | 2026-11-18 |
+| CVE | CVE-2026-156237 |
+| VulDB | [VDB-462006](https://vuldb.com/vuln/462006) |
 | 类型 | 深链白名单绕过致 JSBridge 越权调用 (CWE-183, 关联 CWE-346 / CWE-749) |
 | 受影响对象 | `com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914,SHA-256 `f317bfd9fa27a042a7d6755f9b608ca5630640dbcd2e6cf22983eefa5ea469cd`),更早版本未验证 |
 | 影响 | 攻击者域名令目标 WebView 加载任意页面,`getAuthInfo` 取回 token/satoken/phone,可导致账号接管 |
@@ -136,6 +138,7 @@ host.equals("huachenjie.com") || host.endsWith(".huachenjie.com")
 - 2026-11-18 提交 CNVD(CNVD-C-2026-941784)
 - 2026-11-19 App 内客服:无安全入口,人工客服排队数百人
 - 2026-11-22 向 VulDB(CNA)申请 CVE
+- 2026-12-20 VulDB 受理为 VDB-462006,分配 CVE-2026-156237
 
 ## 附录:方法清单
 

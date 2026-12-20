@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-`com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914) 的漏洞研究与 PoC。
+`com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914) 的漏洞研究与 PoC。CVE-2026-156237 ([VDB-462006](https://vuldb.com/vuln/462006))。
 
 ## 文档
 

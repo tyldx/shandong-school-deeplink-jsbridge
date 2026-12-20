@@ -8,6 +8,8 @@
 |---|---|
 | Reporter | tyldx (tyldx@proton.me) |
 | Report date | 2026-11-18 |
+| CVE | CVE-2026-156237 |
+| VulDB | [VDB-462006](https://vuldb.com/vuln/462006) |
 | Type | Deep-link allowlist bypass to JSBridge privilege escalation (CWE-183, chained with CWE-346 / CWE-749) |
 | Affected | `com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914, SHA-256 `f317bfd9fa27a042a7d6755f9b608ca5630640dbcd2e6cf22983eefa5ea469cd`); earlier versions not verified |
 | Impact | An attacker-controlled domain makes the target WebView load an arbitrary page; `getAuthInfo` returns token/satoken/phone, which can lead to account takeover |
@@ -136,6 +138,7 @@ host.equals("huachenjie.com") || host.endsWith(".huachenjie.com")
 - 2026-11-18 Submitted to CNVD (CNVD-C-2026-941784)
 - 2026-11-19 In-app customer service: no security channel; hundreds queued for a human agent
 - 2026-11-22 Requested a CVE from VulDB (CNA)
+- 2026-12-20 VulDB accepted as VDB-462006, assigned CVE-2026-156237
 
 ## Appendix: method list
 

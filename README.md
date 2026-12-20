@@ -2,7 +2,7 @@
 
 [中文](README.zh.md)
 
-Vulnerability research and PoC for `com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914).
+Vulnerability research and PoC for `com.huachenjie.shandong_school` 8.8.1 (versionCode 26102914). CVE-2026-156237 ([VDB-462006](https://vuldb.com/vuln/462006)).
 
 ## Documents
 
